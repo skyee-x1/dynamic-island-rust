@@ -1,0 +1,14 @@
+{
+  "description": "macOS-style Dynamic Island for Windows \u2014 music control + focus chrono, in Rust (Tauri)",
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  },
+  "name": "dynamic-island",
+  "private": true,
+  "scripts": {
+    "build": "tauri build",
+    "dev": "tauri dev",
+    "tauri": "tauri"
+  },
+  "version": "0.1.0"
+}

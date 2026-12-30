@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dynamic Island</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="island" class="island compact" aria-label="Dynamic Island">
+    <!-- Compact pill -->
+    <section id="compact" class="compact-view">
+      <div class="compact-left">
+        <span id="compact-wave" class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span id="compact-dot" class="focus-dot hidden" aria-hidden="true"></span>
+      </div>
+      <div id="compact-title" class="compact-title">Dynamic Island</div>
+      <div id="compact-right" class="compact-right">--:--</div>
+    </section>
+
+    <!-- Expanded -->
+    <section id="expanded" class="expanded-view" aria-hidden="true">
+      <header class="topbar">
+        <div class="tabs" role="tablist">
+          <button id="tab-music" class="tab active" type="button">♪ Music</button>
+          <button id="tab-focus" class="tab" type="button">◷ Focus</button>
+        </div>
+        <div class="top-actions">
+          <button id="pin-btn" class="icon-btn" type="button" title="Pin open">⌖</button>
+          <button id="hide-btn" class="icon-btn" type="button" title="Hide (tray icon brings it back)">×</button>
+        </div>
+      </header>
+
+      <!-- Music -->
+      <div id="panel-music" class="panel">
+        <div class="music-head">
+          <div id="artwork" class="artwork"><span id="artwork-letter">♪</span></div>
+          <div class="music-meta">
+            <div id="track-title" class="track-title">No music playing</div>
+            <div id="track-artist" class="track-artist">Play something in Spotify, YouTube or Media Player</div>
+            <div id="track-app" class="track-app"></div>
+          </div>
+          <div id="music-wave" class="wave big" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+
+        <div class="progress-wrap">
+          <span id="pos-label">0:00</span>
+          <div class="progress"><div id="progress-fill"></div></div>
+          <span id="dur-label">0:00</span>
+        </div>
+
+        <div class="controls">
+          <button id="prev-btn" class="ctl" type="button" title="Previous">⏮</button>
+          <button id="play-btn" class="ctl main" type="button" title="Play / Pause">▶</button>
+          <button id="next-btn" class="ctl" type="button" title="Next">⏭</button>
+        </div>
+      </div>
+
+      <!-- Focus chrono -->
+      <div id="panel-focus" class="panel hidden">
+        <div class="focus-layout">
+          <div class="ring-wrap">
+            <svg class="ring" viewBox="0 0 120 120">
+              <circle class="ring-bg" cx="60" cy="60" r="52"></circle>
+              <circle id="ring-fg" class="ring-fg" cx="60" cy="60" r="52"></circle>
+            </svg>
+            <div class="ring-center">
+              <div id="focus-time">25:00</div>
+              <div id="focus-label">Focus</div>
+            </div>
+          </div>
+
+          <div class="focus-side">
+            <div class="segmented">
+              <button id="mode-focus" class="seg active" type="button">Focus</button>
+              <button id="mode-chrono" class="seg" type="button">Chrono</button>
+            </div>
+            <div id="presets" class="presets">
+              <button type="button" data-min="15">15m</button>
+              <button type="button" data-min="25" class="active">25m</button>
+              <button type="button" data-min="45">45m</button>
+              <button type="button" data-min="60">60m</button>
+            </div>
+            <div class="focus-controls">
+              <button id="focus-start" class="primary" type="button">Start</button>
+              <button id="focus-reset" class="ghost" type="button">Reset</button>
+            </div>
+            <div id="focus-status" class="focus-status">Ready when you are.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="main.js"></script>
+</body>
+</html>
