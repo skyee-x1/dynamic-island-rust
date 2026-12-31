@@ -31,6 +31,9 @@ jobs:
         with:
           workspaces: src-tauri
 
+      - name: Generate app icons
+        run: python scripts/make-icons.py
+
       - name: Install Tauri CLI
         run: npm ci
 

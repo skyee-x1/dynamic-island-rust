@@ -36,6 +36,7 @@ installer if it is missing.
 
 ```powershell
 npm install
+python scripts/make-icons.py   # generate icons (not committed)
 npm run dev      # develop
 npm run build    # build installer locally (needs Rust + VS Build Tools)
 ```

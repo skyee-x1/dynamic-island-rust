@@ -1,4 +1,6 @@
 node_modules/
+src-tauri/icons/*.png
+src-tauri/icons/*.ico
 src-tauri/target/
 src-tauri/gen/
 .DS_Store
